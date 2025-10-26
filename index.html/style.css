@@ -1,0 +1,99 @@
+body {
+    font-family: "Pixelify Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200vh;
+    margin: 0;
+    background: #4f8aac;
+}
+
+.card {
+    background: white;
+    border-radius: 25px;
+    padding: 40px 30px;
+    width: 400px;              /* 🔹 tamaño más pequeño */
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* sombrita suave */
+    margin-top: 40px;
+}
+
+
+
+#snoopy-img {
+  width: 250px;       
+  height: auto;           
+  display: block;
+  margin: 20px auto;
+  border-radius: 20px;
+  object-fit: contain;
+  transition: all 0.3s ease; 
+}
+
+
+@media (max-width: 600px) {
+  #snoopy-img {
+    width: 120px;   
+  }
+}
+
+
+
+p {
+    font-size: 1.25rem;
+    margin: 10px 0;
+}
+
+#current-stretch {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#time {
+    font-size: 3rem;
+    background: #295d80;
+    color: white;
+    width: 150px;
+    height: 150px;
+    line-height: 150px;
+    border-radius: 50%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#start-btn {
+    background: #295d80;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* === PROGRESS BAR === */
+.progress-container {
+  width: 100%;
+  height: 20px;
+  background: #E4E9E1;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #295d80, #4f8aac);
+  transition: width 1s linear;
+}
+
+#cycle-count {
+  font-size: 1.2rem;
+  color: #317594;
+  margin-top: 10px;
+}
